@@ -1,0 +1,7 @@
+playwright>=1.43
+pydantic>=2.6
+pydantic-settings>=2.2
+structlog>=24.1
+python-dotenv>=1.0
+pytest>=8.0
+pytest-playwright>=0.4
